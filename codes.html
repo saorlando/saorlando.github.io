@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codes | Salvatore Orlando</title>
+<meta name="description" content="XCAPE and other numerical codes developed by Salvatore Orlando for astrophysical plasmas and their emission.">
+<meta property="og:title" content="Codes | Salvatore Orlando">
+<meta property="og:description" content="XCAPE and other numerical codes developed by Salvatore Orlando for astrophysical plasmas and their emission.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://saorlando.github.io/assets/share.jpg">
+<meta property="og:url" content="https://saorlando.github.io/codes.html">
+<link rel="canonical" href="https://saorlando.github.io/codes.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+<noscript><style>button{display:none}</style></noscript>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="name" href="index.html">Salvatore Orlando</a><nav aria-label="Main"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="codes.html" aria-current=page>Codes</a><a href="outreach.html">Outreach</a><a href="about.html">About</a></nav></div></header>
+<main id="main">
+<div class="head"><div class="wrap"><h1>Codes</h1><p>I develop numerical tools that simulate astrophysical plasmas, and tools that turn a simulation into what a telescope would see.</p></div></div>
+<section id="xcape"><div class="wrap split"><div><h2>XCAPE</h2><p>X-ray Colliding-wind Absorbed-Plasma Emission</p><figure><img class="about-img" src="assets/cwb-xray.jpg" width="840" height="760" alt="Simulated X-ray map of a test colliding-wind binary"><figcaption class="figcap">X-ray map of a test binary computed with XCAPE. From <a href="https://arxiv.org/abs/2612.20874">Orlando et al. 2026</a>, CC BY 4.0</figcaption></figure></div><div>
+<p>XCAPE computes the X-ray emission of colliding-wind binaries from 3D hydrodynamic and MHD simulations. In close massive binaries the shocked gas can cool within a layer thinner than a grid cell, so a simulation alone misses part of the X-rays. XCAPE adds that missing emission with a sub-grid model.</p>
+<dl><dt>Output</dt><dd>Spectra, images, emission-measure maps, line profiles and orbital light curves</dd><dt>Physics</dt><dd>Non-equilibrium ionization, different electron and ion temperatures, wind absorption and stellar occultation</dd><dt>Input</dt><dd>PLUTO simulations in version 1.2. Support for other codes is planned.</dd><dt>Language</dt><dd>Python, with numpy and scipy</dd><dt>License</dt><dd>GNU GPL v3, free for registered users</dd><dt>Accuracy</dt><dd>Absolute luminosities of partially radiative systems are uncertain by about a factor of two.</dd></dl>
+<p style="margin-top:1.6rem"><a class="btn dark" href="https://xcape-code.github.io">Go to the XCAPE website</a></p>
+<p><a href="https://xcape-code.github.io/assets/XCAPE_manual.pdf">User guide (PDF)</a></p>
+<ul class="pubs"><li><h3><a href="https://arxiv.org/abs/2612.20874">XCAPE: A code for synthesizing thermal X-ray emission from unresolved radiative shocks in colliding-wind binaries</a></h3><p>Orlando, Anastasopoulou, Pillitteri, et al. 2026, submitted to A&amp;A, arXiv:2612.20874</p></li></ul><p class="figcap">Developed with K. Anastasopoulou, I. Pillitteri, E. Flaccomio, O. Petruk, M. Guarcello and M. Kopsacheili.</p></div></div></section>
+<section><div class="wrap split"><h2>Other codes</h2><dl><dt>REMLIGHT</dt><dd>Synthesizes synchrotron radio and X-ray emission, and inverse Compton gamma-ray emission, from hydrodynamic and MHD models</dd><dt>FLASH modules</dt><dd>Thermal conduction along the magnetic field, viscosity and non-equilibrium ionization for the FLASH code</dd><dt>OPHELIA</dt><dd>Computes deviations from ionization equilibrium</dd><dt>SIPHON</dt><dd>Steady siphon flows in magnetically confined coronal plasma</dd><dt>EOLO</dt><dd>Models of the solar wind</dd><dt>WAVES</dt><dd>Propagation of Alfvén waves in the solar wind</dd></dl></div></section>
+</main>
+<footer><div class="wrap"><p>INAF – Osservatorio Astronomico di Palermo<br>Piazza del Parlamento 1, 90134 Palermo, Italy<br><span data-mail>salvatore.orlando [at] inaf.it</span><br><small>Header image: simulation from <a href="https://doi.org/10.1051/0004-6361/202553902">Orlando et al. 2025</a>, CC BY 4.0</small></p><p class="l"><a href="https://orcid.org/0000-0003-2836-540X">ORCID</a><a href="https://scixplorer.org/search?d=astrophysics&amp;fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&amp;fq=%7B%21type%3Daqp+v%3D%24fq_property%7D&amp;fq_database=database%3A+%28astronomy+OR+physics%29&amp;fq_property=property%3A+%28refereed%29&amp;p=1&amp;q=author%3A%28%22Orlando%2C+Salvatore%22%29&amp;sort=date+desc">NASA ADS</a><a href="https://sketchfab.com/sorlando">Sketchfab</a><a href="https://www.artstation.com/saorlando4">ArtStation</a><a href="https://www.oapa.inaf.it/personal-pages/salvatore-orlando/">INAF</a></p></div></footer>
+</body>
+</html>

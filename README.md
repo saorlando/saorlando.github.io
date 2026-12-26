@@ -13,6 +13,8 @@ Sito statico per GitHub Pages. Non richiede compilazione.
 
 - `index.html`: home
 - `research.html`: ricerca
+- `wr20a-viewer.html`: visualizzatore 3D di WR 20a (copia del file su Zenodo, DOI 10.5281/zenodo.25573634)
+- `codes.html`: codici sviluppati
 - `publications.html`: pubblicazioni scelte (copia un blocco `<li>` per aggiungerne una)
 - `outreach.html` e `it/divulgazione.html`: divulgazione. Modifica sempre entrambe.
 - `about.html`: profilo e contatti

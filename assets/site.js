@@ -1,9 +1,9 @@
-// Load a Sketchfab model only when the visitor asks for it (no third-party request before the click)
-document.querySelectorAll("button[data-model]").forEach(function (btn) {
+// Load a 3D model only when the visitor asks for it: Sketchfab (no third-party request before the click) or our own WR 20a viewer (7.5 MB)
+document.querySelectorAll("button[data-model], button[data-src]").forEach(function (btn) {
   btn.addEventListener("click", function () {
     var box = document.createElement("div"), f = document.createElement("iframe");
     box.className = "viewer";
-    f.src = "https://sketchfab.com/models/" + btn.dataset.model + "/embed?autostart=1&dnt=1&ui_theme=dark";
+    f.src = btn.dataset.src || "https://sketchfab.com/models/" + btn.dataset.model + "/embed?autostart=1&dnt=1&ui_theme=dark";
     f.title = btn.dataset.title;
     f.allow = "autoplay; fullscreen; xr-spatial-tracking";
     f.allowFullscreen = true;
