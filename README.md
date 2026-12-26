@@ -4,10 +4,10 @@ Sito statico per GitHub Pages. Non richiede compilazione.
 
 ## Pubblicare
 
-1. Su GitHub crea un repository **pubblico** chiamato `TUO-USERNAME.github.io`.
+1. Su GitHub crea un repository **pubblico** chiamato `saorlando.github.io`.
 2. Scegli *Add file > Upload files* e trascina il **contenuto** di questa cartella (non la cartella stessa), comprese `assets` e `it`. Conferma con *Commit changes*.
 3. In *Settings > Pages* scegli *Deploy from a branch*, ramo `main`, cartella `/ (root)`.
-4. Dopo qualche minuto il sito risponde su `https://TUO-USERNAME.github.io`.
+4. Dopo qualche minuto il sito risponde su `https://saorlando.github.io`.
 
 ## Aggiornare
 
