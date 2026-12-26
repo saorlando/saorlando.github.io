@@ -22,6 +22,8 @@ document.querySelectorAll("button[data-model], button[data-src]").forEach(functi
   var save = navigator.connection && navigator.connection.saveData;
   if (!save && !matchMedia("(prefers-reduced-motion: reduce)").matches) v.play().catch(label);
 })();
+// Print the collapsed lists too
+window.addEventListener("beforeprint", function () { document.querySelectorAll("details").forEach(function (d) { d.open = true; }); });
 // Build the e-mail link in the browser, to limit address harvesting
 document.querySelectorAll("[data-mail]").forEach(function (el) {
   var a = document.createElement("a"), m = "salvatore.orlando" + "@" + "inaf.it";
