@@ -19,7 +19,7 @@ Sito statico per GitHub Pages. Non richiede compilazione.
 - `publications.html`: pubblicazioni scelte (copia un blocco `<li>` per aggiungerne una)
 - `outreach.html` e `it/divulgazione.html`: divulgazione. Modifica sempre entrambe.
 - `about.html`: profilo e contatti
-- `assets/portrait.webp`: ritratto scontornato in apertura; `assets/salvatore-orlando.jpg`: ritratto nelle altre pagine
+- `assets/portrait-cut.webp`: ritratto senza sfondo (apertura della home); `assets/portrait.jpg`: ritratto in About e nella divulgazione
 - `assets/supernova.mp4` e `supernova-s.mp4` (telefono): filmato in apertura; `supernova.jpg` e' il suo primo fotogramma
 
 ## Aggiungere un modello Sketchfab
